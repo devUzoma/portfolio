@@ -11,12 +11,14 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   icons: [],
   title: "Chukwuemezie Emmanuel Uzoma",
-  description: "Chukwuemezie Emmanuel Uzoma's Portfolio || Software Engineer Full Stack Engineer",
+  description:
+    "Chukwuemezie Emmanuel Uzoma's Portfolio || Software Engineer Full Stack Engineer",
   keywords: [
     "Chukwuemezie",
     "chukwuemezie Emmanuel",
     "chukwuemezie emmanuel uzoma",
     "flutter developer",
+    "flutter mobile developer",
     "node js developer",
     "software engineer",
     "software developer in owerri",

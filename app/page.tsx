@@ -1,7 +1,12 @@
 import { Badge } from "@/components/ui/badge";
 import Image from "next/image";
 import Link from "next/link";
-import { SiGithub, SiGmail, SiIndeed, SiMailbox, SiMessenger, SiX } from "react-icons/si";
+import {
+  SiGithub,
+  SiGmail,
+  SiIndeed,
+  SiX,
+} from "react-icons/si";
 
 import { CgStack, CgListTree } from "react-icons/cg";
 import { ArrowUpRightIcon } from "lucide-react";
@@ -18,7 +23,6 @@ export default function Home() {
     "EXPRESS JS",
     "NODE JS",
   ];
-  
 
   const socials = [
     {
@@ -61,6 +65,19 @@ export default function Home() {
         {
           name: "Web",
           url: "https://erranly.com",
+        },
+      ],
+    },
+
+    {
+      name: "Gonalt",
+      desc: "Get virtual numbers for instant OTP verification and grow your social media presence with powerful marketing services (SMM). Everything you need, all in one place.",
+      github: null,
+      stack: ["Next JS", "Nest JS", "TypeScript"],
+      platforms: [
+        {
+          name: "Web",
+          url: "https://gonalt.com",
         },
       ],
     },
@@ -139,7 +156,10 @@ export default function Home() {
                       className="flex flex-row items-center"
                     >
                       <Icon className="m-1" />{" "}
-                      <span className="text-sm whitespace-nowrap"> {social.text}</span>
+                      <span className="text-sm whitespace-nowrap">
+                        {" "}
+                        {social.text}
+                      </span>
                     </Link>
                   </div>
                 );
